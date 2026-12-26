@@ -334,11 +334,122 @@
 
     <hr class="section-rule">
 
+    <!-- Stage 3: Drafted from Phase 3 bullet points (pages 6–8) in Mridul's voice -->
     <section id="stage-3" class="stage-section prose-col">
       <p class="stage-tag">Phase 3</p>
       <h2>The Combustion Chamber — Where Physics Gets Uncomfortable</h2>
+
+      <p>
+        Okay, now that the compressor has crushed our air down to insane pressures, it is finally time
+        to light the fire! Welcome to Phase 3, the combustion chamber—basically the dragon’s belly.
+        Its job sounds simple on paper: take that squeezed air, spray it with fuel, burn the mixture
+        at constant pressure, and send the rapidly expanding gas blasting toward the turbine. Except
+        there is an immediate problem: the air coming in is moving FAST. Trying to keep a steady fire
+        alive inside here is literally like trying to light a match in a hurricane. So before anything
+        even ignites, the chamber has to slow the air down and engineer a stable dead zone—a “calm zone”—right
+        in the middle of what is essentially a high-pressure wind tunnel.
+      </p>
+
+      <p>
+        And here’s a twist that throws almost everyone off: most of the air rushing through a jet engine
+        never actually burns anything! The overall air-to-fuel ratio in the combustion stage is around
+        <strong>100:1</strong>—meaning for every 100 parts of air, only about 1 part is fuel! Compare
+        that to the <em>stoichiometric ratio</em> (the “perfect recipe” where everything burns completely
+        with zero leftovers), which is about <strong>15:1</strong>. That means the engine is basically
+        running six times leaner than what would burn most efficiently. Why? Because all that leftover air
+        isn’t wasted—it’s used to cool the engine! The combustion chamber is literally on fire and cooling
+        itself with its own air at the exact same time.
+      </p>
+
+      <p>
+        To pull off that crazy balancing act, the chamber isn’t just one big empty box. It’s carefully split
+        into <strong>three zones</strong>:
+      </p>
+      <ul>
+        <li>
+          <strong>The Primary Zone:</strong> This is where the air actually mixes with the fuel and burns.
+        </li>
+        <li>
+          <strong>The Intermediate Zone:</strong> Gets a second injection of air to finish the reaction
+          and dilute high concentrations of carbon monoxide.
+        </li>
+        <li>
+          <strong>The Dilution Zone:</strong> Injects extra cooling air at the back to bring the exhaust
+          down to a temperature the turbine blades can actually survive. Seriously, the combustion chamber
+          creates a massive problem for itself—and then uses its own dilution zone to fix it before passing
+          the gas along!
+        </li>
+      </ul>
+
+      <p>
+        Wait—how hot are we actually talking here? Inside the combustion chamber, those pressurized gases
+        reach <strong>1,800 to 2,000 °C</strong>. For context, lava erupting out of a volcano is roughly
+        700 to 1,200 °C. That means the inside of a jet engine sitting right under your airplane window is
+        significantly hotter than a volcanic eruption! So why doesn’t the whole thing turn into a puddle
+        of molten metal? Two tricks keep it alive. First, some cooler air from before combustion gets fed
+        along the walls to act like a thin boundary layer between the walls and the fire. Second, the
+        <!-- FACT-CHECK: Real combustor liners are nickel/cobalt superalloys (titanium burns at these temps), and thin ceramic TBCs drop the surface temp *by* ~150–300 °C (working alongside film cooling). Check with Mridul before final polish. -->
+        chamber itself is built from tough high-temp metal (noted in the research as titanium alloy) coated
+        in a super-thin layer of ceramic that drops the wall temperature dramatically—down to around
+        300 °C, a drop of 1,700 °C. Honestly, pulling that off is one of the coolest engineering
+        achievements ever made.
+      </p>
+
+      <p>
+        Right at the front of the primary zone sits one of the most important parts in the whole engine:
+        the dome and the <strong>swirler</strong>. Its job is to whip up turbulence so air and fuel mix
+        super fast. Most modern designs are swirler-stabilized, meaning they create a local low-pressure
+        pocket where some of the hot combustion products swirl back around to keep the flame locked in
+        place. There’s a catch, though—there’s always a catch. Higher turbulence means higher pressure loss.
+        Too little turbulence and the air and fuel don’t mix, so the flame blows right out. Too much
+        turbulence and you bleed off pressure you can never get back.
+      </p>
+
+      <p>
+        Oh, and not all combustion chambers share the same shape! Engineers use <strong>three main designs</strong>,
+        each with its own tradeoffs:
+      </p>
+      <ul>
+        <li>
+          <strong>Multiple chamber (can):</strong> Individual flame chambers arranged in a ring around the
+          engine—used in early axial-flow engines.
+        </li>
+        <li>
+          <strong>Can-annular:</strong> Combines both ideas, putting several individual flame tubes inside
+          one shared outer casing.
+        </li>
+        <li>
+          <strong>Annular:</strong> One single ring-shaped flame tube—shaped like a donut—wrapping all the
+          way around the central shaft between the compressor and the turbine. This is what you’ll find in
+          almost every modern commercial turbofan because it’s compact, wastes less space, and gives a more
+          even temperature at the exit. The downside? It’s way harder to test and develop, because you can’t
+          just test one little slice by itself—you have to test the whole thing.
+        </li>
+      </ul>
+
+      <p>
+        And before we move on, we HAVE to talk about the <strong>afterburner</strong>—the thing that gives
+        military fighter jets that iconic bright flame shooting out the back! Remember how most of the air
+        never actually burned? An afterburner takes advantage of all that leftover oxygen by dumping raw fuel
+        DIRECTLY into the hot exhaust stream behind the turbine and lighting it all over again. The result is
+        a massive spike in thrust for supersonic flight, takeoffs, or combat. The catch? EXTRAORDINARY fuel
+        consumption—afterburners drink fuel so fast they’d drain a commercial airliner’s tank in minutes!
+      </p>
+
+      <details class="glossary-note">
+        <summary>Quick terms from Phase 3 (Stoichiometric, Annulus &amp; Afterburner)</summary>
+        <dl>
+          <dt>Stoichiometric ratio</dt>
+          <dd>The exact, “perfect recipe” ratio of air and fuel needed for a chemical reaction to complete with no leftovers—about 15:1 here, compared to the engine’s overall ~100:1.</dd>
+          <dt>Annulus</dt>
+          <dd>A donut- or ring-shaped space wrapped around the central shaft connecting the compressor and turbine.</dd>
+          <dt>Afterburner</dt>
+          <dd>An extra section behind the turbine (mainly on military supersonic jets) that injects and ignites fuel in the leftover oxygen of the hot exhaust for a huge burst of thrust.</dd>
+        </dl>
+      </details>
+
       <div class="wip-note">
-        <strong>Coming in Commit 4:</strong> Your Phase 3 notes turned into prose + air-to-fuel ratio slider (100:1 vs 15:1), swirler tradeoff explorer, combustor shapes, and Afterburner toggle.
+        <strong>Interactive slot (later):</strong> Air-to-fuel ratio slider (100:1 vs 15:1), swirler turbulence tradeoff meter, clickable combustor shapes (can / can-annular / annular), and an Afterburner switch.
       </div>
     </section>
 

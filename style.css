@@ -175,6 +175,15 @@ p {
   margin: 0 0 18px;
 }
 
+.prose-col ul {
+  margin: 0 0 20px;
+  padding-left: 22px;
+}
+
+.prose-col li {
+  margin-bottom: 8px;
+}
+
 .muted {
   color: var(--ink-soft);
 }
