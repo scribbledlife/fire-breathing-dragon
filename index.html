@@ -578,20 +578,160 @@
 
     <hr class="section-rule">
 
+    <!-- Stage 5: Drafted from Stage 5 bullet points (pages 13–15) in Mridul's voice -->
     <section id="stage-5" class="stage-section prose-col">
       <p class="stage-tag">Stage 5</p>
       <h2>The Exhaust Nozzle — Where Everything Pays Off</h2>
+
+      <p>
+        Even after the turbine steals its share of energy to spin the compressor up front, those hot
+        exhaust gases still have massive amounts of heat and pressure left inside them. Enter the
+        <strong>exhaust nozzle</strong>—the engine’s final sentence. Everything before this was
+        preparation. The nozzle has three exact jobs: generate thrust, guide the exhaust back to
+        free-stream outside conditions, and set the mass flow rate through the whole engine by controlling
+        the exit area. Its whole mission is taking all that leftover energy and turning it into one single
+        thing: <strong>raw velocity</strong>.
+      </p>
+
+      <p>
+        And the reason any of this pushes an airplane forward comes down to one of the most famous laws
+        in physics: <strong>Newton’s Third Law</strong>. For every action, there is an equal and opposite
+        reaction. Picture standing on ice and throwing a bowling ball as hard as you possibly can—you slide
+        backwards, right? A jet engine is doing the exact same thing, except instead of one bowling ball,
+        it’s hurling <strong>hundreds of kilograms of air per second</strong> out the back! That change in
+        momentum (mass multiplied by velocity) creates the forward reaction force we call <strong>thrust</strong>.
+      </p>
+
+      <p>
+        Now, there are really only two ways to make more thrust, and picking one completely changes what
+        your airplane looks like:
+      </p>
+      <ul>
+        <li>
+          <strong>Wide and gentle (high-bypass turbofan):</strong> Grab as much air per second as humanly
+          possible and speed it up only a moderate amount. That’s the giant fanned engine hanging under
+          every commercial airliner’s wing—built for efficiency.
+        </li>
+        <li>
+          <strong>Narrow and violent (turbojet / afterburner):</strong> Push a smaller stream of air out
+          way, <em>way</em> faster than it came in. That’s the fighter-jet approach—built for raw speed.
+        </li>
+      </ul>
+
+      <p>
+        Most commercial jets use a <strong>convergent nozzle</strong>—basically a tube that gets narrower
+        toward the exit. Think about squeezing the tip of a garden hose: as the opening shrinks, the water
+        shoots out faster. Here, pressure turns straight into velocity. Until you hit a weird speed limit!
+        Once the pressure ratio across the nozzle climbs past about <strong>1.8:1</strong>, the flow hits
+        the speed of sound at the narrowest point and <strong>chokes</strong>. After that, squeezing the
+        tube narrower can’t accelerate the gas any faster.
+      </p>
+
+      <p>
+        So how do fighter jets and rockets push gas <em>past</em> the speed of sound? This is one of the
+        most counterintuitive designs in all of engineering: you don’t keep narrowing the tube. You narrow
+        it first—and then <strong>widen it back out again</strong>! That hourglass shape is called a
+        <strong>convergent-divergent (CD) nozzle</strong>, or a <em>de Laval nozzle</em>. The narrowing
+        section accelerates the exhaust to exactly Mach 1 (roughly 343 m/s, or 1,235 km/h at sea level)
+        right at the skinniest spot—the <em>throat</em>. Then, in the widening section, because supersonic
+        gas is compressible (its density changes as it moves), physics flips completely upside down
+        compared to your garden hose, and widening the tube accelerates the gas even <em>faster</em> past
+        Mach 1! It’s the exact shape behind fighter jets, rockets, and the Space Shuttle.
+      </p>
+
+      <p>
+        And since fighter jets fly at wildly different speeds and altitudes, a fixed shape won’t cut it.
+        Afterburner-equipped engines use <strong>variable-geometry nozzles</strong>—movable metal panels
+        or petals that open and close like the iris of a camera lens in real time! Without them, lighting
+        an afterburner inside a fixed nozzle would instantly wreck the engine because the sudden pressure
+        spike would have nowhere to go. Next time you watch a fighter jet at an airshow, look right at the
+        tail—you can literally watch those petals flare wide open the moment the afterburner kicks in.
+      </p>
+
+      <p>
+        Zoom out for a second, because the nozzle quietly reveals the magic of the whole dragon. It adds
+        no heat, no pressure, nothing new at all—it just converts every ounce of work done upstream into
+        directed velocity. Mass flow rate, exhaust speed, exit pressure: all decided by a carefully shaped
+        tube. A tube that lifts hundreds of tonnes of airplane off the runway, carries it at 40,000 feet,
+        and blasts it nearly to the speed of sound. So next time someone in your family complains, “GOSH,
+        this plane is SOO loud,” just smile and think about the fire-breathing dragon hanging right outside
+        the window.
+      </p>
+
+      <details class="glossary-note">
+        <summary>Quick terms from Stage 5 (Newton’s Third Law, Choked Flow, de Laval &amp; More)</summary>
+        <dl>
+          <dt>Newton’s Third Law</dt>
+          <dd>For every action, there is an equal and opposite reaction. Blasting exhaust backwards pushes the aircraft forward.</dd>
+          <dt>Momentum</dt>
+          <dd>Mass multiplied by velocity—changing the momentum of air rushing through the engine requires force, and that force is thrust.</dd>
+          <dt>High-bypass turbofan</dt>
+          <dd>The giant fanned engine under commercial airliners that moves a huge mass of air at moderate speed for efficiency.</dd>
+          <dt>Convergent nozzle</dt>
+          <dd>A nozzle that narrows toward the exit, accelerating subsonic exhaust like squeezing a garden hose.</dd>
+          <dt>Choked flow</dt>
+          <dd>The limit where a narrowing nozzle accelerates gas to the speed of sound (~1.8:1 pressure ratio) and cannot push it faster without changing shape.</dd>
+          <dt>Convergent-divergent (CD) nozzle</dt>
+          <dd>Also called a de Laval nozzle—an hourglass shape that narrows to choke flow at Mach 1, then widens to accelerate compressible gas to supersonic speed.</dd>
+          <dt>Variable-geometry nozzle</dt>
+          <dd>Movable tail flaps (“petals”) that open and close like a camera iris to handle changing thrust settings and afterburner pressure spikes.</dd>
+        </dl>
+      </details>
+
       <div class="wip-note">
-        <strong>Coming in Commit 6:</strong> Newton’s Third Law, convergent vs de Laval hourglass nozzle explorer, choked flow &amp; variable-geometry petals.
+        <strong>Interactive slot (later):</strong> Convergent vs de Laval hourglass nozzle explorer (pressure ratio slider past 1.8:1 showing choked flow &amp; supersonic flip) + variable-geometry iris petals linked to Afterburner!
       </div>
     </section>
 
     <hr class="section-rule">
 
+    <!-- Full bibliography from pages 16–18 (+ inline LibreTexts link from page 6) -->
     <section id="sources" class="stage-section prose-col">
       <p class="stage-tag">Bibliography</p>
       <h2>Sources &amp; Further Reading</h2>
-      <p class="muted">All 25 references from your research PDF will be formatted cleanly here in Commit 6.</p>
+      <p class="muted">All 37 references collected during research for this explorable.</p>
+      <details class="glossary-note sources-drawer">
+        <summary>Show all 37 sources</summary>
+        <ol class="sources-list">
+          <li>American Scientist. (2018, April 30). <em>Each blade a single crystal.</em> <a href="https://www.americanscientist.org/article/each-blade-a-single-crystal" target="_blank" rel="noopener">americanscientist.org</a></li>
+          <li>Arnedo, M. (2024, June 26). <em>Inlet.</em> Engineering LibreTexts. <a href="https://eng.libretexts.org/Bookshelves/Aerospace_Engineering/Fundamentals_of_Aerospace_Engineering_(Arnedo)/06:_Aircraft_propulsion/6.02:_The_jet_engine/6.2.02:_Inlet" target="_blank" rel="noopener">eng.libretexts.org</a></li>
+          <li>Arnedo, M. (2024, June 26). <em>Combustion chamber.</em> Engineering LibreTexts. <a href="https://eng.libretexts.org/Bookshelves/Aerospace_Engineering/Fundamentals_of_Aerospace_Engineering_(Arnedo)/06:_Aircraft_propulsion/6.02:_The_jet_engine/6.2.04:_Combustion_chamber" target="_blank" rel="noopener">eng.libretexts.org</a></li>
+          <li>Arnedo, M. (2024, June 26). <em>Nozzles.</em> Engineering LibreTexts. <a href="https://eng.libretexts.org/Bookshelves/Aerospace_Engineering/Fundamentals_of_Aerospace_Engineering_(Arnedo)/06:_Aircraft_propulsion/6.02:_The_jet_engine/6.2.06:_Nozzles" target="_blank" rel="noopener">eng.libretexts.org</a></li>
+          <li>Atlas Copco. (2026, February 3). <em>Axial vs centrifugal compressors: Guide and comparison.</em> Atlas Copco UAE. <a href="https://www.atlascopco.com/en-ae/compressors/air-compressor-blog/axial-compressor-vs-centrifugal-compressors-how-are-they-differences" target="_blank" rel="noopener">atlascopco.com</a></li>
+          <li>Blazing Trails. (2020, October 28). <em>Anatomy of a jet engine: The compressor section.</em> <a href="https://www.blazingtrails.info/post/anatomy-of-a-jet-engine-the-compressor-section" target="_blank" rel="noopener">blazingtrails.info</a></li>
+          <li>Chemistry LibreTexts. (n.d.). <em>Brayton Cycle.</em> <a href="http://chem.libretexts.org/Bookshelves/Physical_and_Theoretical_Chemistry_Textbook_Maps/Supplemental_Modules_(Physical_and_Theoretical_Chemistry)/Thermodynamics/Thermodynamic_Cycles/Brayton_Cycle" target="_blank" rel="noopener">chem.libretexts.org</a></li>
+          <li>ENSER. (2025, May 20). <em>Explanation of the Brayton cycle inside a jet engine.</em> ENSER Corporation. <a href="https://enser.com/explanation-of-the-brayton-cycle-inside-a-jet-engine/" target="_blank" rel="noopener">enser.com</a></li>
+          <li>Monroe Aerospace. (n.d.). <em>How jet engine air intakes work.</em> <a href="https://monroeaerospace.com/blog/how-jet-engine-air-intakes-work/" target="_blank" rel="noopener">monroeaerospace.com</a></li>
+          <li>NASA Glenn Research Center. (2024, September 12). <em>Nozzle design: Converging/diverging (CD) nozzle.</em> <a href="https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/nozzle-design/" target="_blank" rel="noopener">www1.grc.nasa.gov</a></li>
+          <li>NASA Glenn Research Center. (2025, November 6). <em>Thrust equation.</em> <a href="https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-force/" target="_blank" rel="noopener">www1.grc.nasa.gov</a></li>
+          <li>NASA Glenn Research Center. (n.d.). <em>Axial compressors.</em> <a href="https://www.grc.nasa.gov/www/k-12/airplane/caxial.html" target="_blank" rel="noopener">grc.nasa.gov</a></li>
+          <li>NASA Glenn Research Center. (n.d.). <em>Compressors.</em> <a href="https://www.grc.nasa.gov/www/k-12/VirtualAero/BottleRocket/airplane/compress.html" target="_blank" rel="noopener">grc.nasa.gov</a></li>
+          <li>NASA Glenn Research Center. (n.d.). <em>General thrust equation.</em> <a href="https://www.grc.nasa.gov/www/k-12/VirtualAero/BottleRocket/airplane/thrsteq.html" target="_blank" rel="noopener">grc.nasa.gov</a></li>
+          <li>NASA Glenn Research Center. (n.d.). <em>Turbine engine thermodynamic cycle: Brayton cycle.</em> <a href="https://www.grc.nasa.gov/www/k-12/airplane/brayton.html" target="_blank" rel="noopener">grc.nasa.gov</a></li>
+          <li>NASA. (2025, July 11). <em>Special projects laboratory: Turbine cooling.</em> <a href="https://www.nasa.gov/special-projects-laboratory-turbine-cooling/" target="_blank" rel="noopener">nasa.gov</a></li>
+          <li>Nuclear Power. (2021, November 14). <em>Brayton cycle: Gas turbine engine.</em> <a href="https://www.nuclear-power.com/nuclear-engineering/thermodynamics/thermodynamic-cycles/brayton-cycle-gas-turbine-engine/" target="_blank" rel="noopener">nuclear-power.com</a></li>
+          <li>Olsen, E. (2019, August 22). <em>How does a jet engine work? Brayton thermodynamic cycle and efficiencies.</em> GlobalSpec. <a href="https://insights.globalspec.com/article/12477/how-does-a-jet-engine-work-brayton-thermodynamic-cycle-and-efficiencies" target="_blank" rel="noopener">insights.globalspec.com</a></li>
+          <li>Pilot Institute. (2023, July 17). <em>How does a jet engine work?</em> <a href="https://pilotinstitute.com/jet-engine-explained/" target="_blank" rel="noopener">pilotinstitute.com</a></li>
+          <li>Pilot Institute. (2025, March 7). <em>Turbofan vs turbojet: What’s the difference?</em> <a href="https://pilotinstitute.com/turbofan-vs-turbojet/" target="_blank" rel="noopener">pilotinstitute.com</a></li>
+          <li>Purdue University. (n.d.). <em>Inlet basics.</em> Purdue AAE Propulsion. <a href="https://engineering.purdue.edu/~propulsi/propulsion/jets/basics/inlet.html" target="_blank" rel="noopener">engineering.purdue.edu</a></li>
+          <li>Safe Fly Aviation. (2025, November 3). <em>The evolution of turbine blades in jet engines: From early innovations to modern marvels.</em> <a href="https://safefly.aero/turbine-blades-in-jet-engines/" target="_blank" rel="noopener">safefly.aero</a></li>
+          <li>ScienceDirect. (n.d.). <em>Axial flow compressors: An overview.</em> Elsevier. <a href="https://www.sciencedirect.com/topics/engineering/axial-flow-compressors" target="_blank" rel="noopener">sciencedirect.com</a></li>
+          <li>ScienceDirect. (n.d.). <em>Blade cooling: An overview.</em> Elsevier. <a href="https://www.sciencedirect.com/topics/engineering/blade-cooling" target="_blank" rel="noopener">sciencedirect.com</a></li>
+          <li>ScienceDirect. (n.d.). <em>Brayton cycle: An overview.</em> Elsevier. <a href="https://www.sciencedirect.com/topics/earth-and-planetary-sciences/brayton-cycle" target="_blank" rel="noopener">sciencedirect.com</a></li>
+          <li>ScienceDirect. (n.d.). <em>Bypass ratio: An overview.</em> Elsevier. <a href="https://www.sciencedirect.com/topics/engineering/bypass-ratio" target="_blank" rel="noopener">sciencedirect.com</a></li>
+          <li>SoftInWay. (2024, October 6). <em>Cooling methods in turbine blades.</em> SoftInWay Inc. <a href="https://www.softinway.com/cooling-methods-in-turbine-blades/" target="_blank" rel="noopener">softinway.com</a></li>
+          <li>Wassgren, C. (2021, December 15). <em>Notes on thermodynamics, fluid mechanics, and gas dynamics.</em> Purdue University. <a href="https://engineering.purdue.edu/~wassgren/teaching/ME20000/NotesAndReading/Lec39_Reading_Wassgren.pdf" target="_blank" rel="noopener">engineering.purdue.edu</a></li>
+          <li>Wikimedia Foundation. (2025, November 16). <em>Turbine blade.</em> Wikipedia. <a href="https://en.wikipedia.org/wiki/Turbine_blade" target="_blank" rel="noopener">en.wikipedia.org</a></li>
+          <li>Wikimedia Foundation. (2026, February 12). <em>Brayton cycle.</em> Wikipedia. <a href="https://en.wikipedia.org/wiki/Brayton_cycle" target="_blank" rel="noopener">en.wikipedia.org</a></li>
+          <li>Wikimedia Foundation. (2026, February 14). <em>Axial compressor.</em> Wikipedia. <a href="https://en.wikipedia.org/wiki/Axial_compressor" target="_blank" rel="noopener">en.wikipedia.org</a></li>
+          <li>Wikimedia Foundation. (2026, January 9). <em>Intake.</em> Wikipedia. <a href="https://en.wikipedia.org/wiki/Intake" target="_blank" rel="noopener">en.wikipedia.org</a></li>
+          <li>Wikimedia Foundation. (2025, May 19). <em>Propelling nozzle.</em> Wikipedia. <a href="https://en.wikipedia.org/wiki/Propelling_nozzle" target="_blank" rel="noopener">en.wikipedia.org</a></li>
+          <li>Wikimedia Foundation. (n.d.). <em>De Laval nozzle.</em> Wikipedia. <a href="https://en.wikipedia.org/wiki/De_Laval_nozzle" target="_blank" rel="noopener">en.wikipedia.org</a></li>
+          <li>Wikimedia Foundation. (n.d.). <em>Thrust.</em> Wikipedia. <a href="https://en.wikipedia.org/wiki/Thrust" target="_blank" rel="noopener">en.wikipedia.org</a></li>
+          <li>Xometry. (2023, May 18). <em>Jet engine major components: How do they work?</em> <a href="https://www.xometry.com/resources/3d-printing/engine-components/" target="_blank" rel="noopener">xometry.com</a></li>
+          <li>Zenka Europe. (2025, September 2). <em>How jet engines survive extreme heat.</em> Zenka Europe UAB. <a href="https://zenkaeurope.com/blog/power-supplies/jet-engines-survive-extreme-heat" target="_blank" rel="noopener">zenkaeurope.com</a></li>
+        </ol>
+      </details>
     </section>
   </main>
 

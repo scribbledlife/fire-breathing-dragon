@@ -359,6 +359,23 @@ p {
   color: var(--ink-soft);
 }
 
+.sources-list {
+  margin: 14px 0 4px;
+  padding-left: 24px;
+  font-size: 14px;
+  line-height: 1.55;
+  color: var(--ink-soft);
+}
+
+.sources-list li {
+  margin-bottom: 8px;
+}
+
+.sources-list a {
+  color: var(--air);
+  word-break: break-word;
+}
+
 /* ---------- WIP Placeholder Notes ---------- */
 .wip-note {
   background: var(--paper-deep);
