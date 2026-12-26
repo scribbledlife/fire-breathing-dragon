@@ -3,39 +3,39 @@
 
 const STAGE_INFO = {
   1: {
-    kicker: "Phase 01 · Cold Air In",
+    kicker: "Chamber I · Rune of Breath",
     title: "The Air Intake — The Dragon’s Mouth",
-    text: "Slows rushing outside air down and builds initial pressure without wasting a drop of its energy. Go supersonic and shock waves enter the chat.",
+    text: "Slows rushing outside air down and builds initial pressure without wasting a drop of its energy. Go supersonic and shock waves enter the scroll.",
     href: "#stage-1",
-    linkText: "Jump to Stage 1 ↓"
+    linkText: "Read Chamber I ↓"
   },
   2: {
-    kicker: "Phase 02 · High Pressure",
+    kicker: "Chamber II · Rune of Pressure",
     title: "The Compressor — Squeezing Air",
     text: "Alternating rows of spinning rotors and still stators step the pressure up bit by bit—shrinking as the air gets denser.",
     href: "#stage-2",
-    linkText: "Jump to Stage 2 ↓"
+    linkText: "Read Chamber II ↓"
   },
   3: {
-    kicker: "Phase 03 · 1,800–2,000 °C",
-    title: "The Combustion Chamber — Lighting a Match in a Hurricane",
-    text: "Creates a calm zone inside a high-pressure wind tunnel, mixes fuel with air, and burns it hotter than volcanic lava—while cooling itself.",
+    kicker: "Chamber III · Rune of Fire",
+    title: "The Combustion Chamber — A Match in a Hurricane",
+    text: "Carves a calm zone inside a high-pressure wind tunnel, mixes fuel with air, and burns hotter than volcanic lava—while cooling itself.",
     href: "#stage-3",
-    linkText: "Jump to Stage 3 ↓"
+    linkText: "Read Chamber III ↓"
   },
   4: {
-    kicker: "Stage 04 · Extreme RPM",
-    title: "The Turbine — Stealing Energy Back",
-    text: "Single-crystal superalloy blades steal energy from the exhaust to spin the compressor up front, surviving hotter than their own melting point.",
+    kicker: "Chamber IV · Rune of the Iron Heart",
+    title: "The Turbine — Surviving Its Own Melting Point",
+    text: "Single-crystal superalloy blades steal energy from the exhaust to spin the compressor up front, hotter than their own melting point.",
     href: "#stage-4",
-    linkText: "Jump to Stage 4 ↓"
+    linkText: "Read Chamber IV ↓"
   },
   5: {
-    kicker: "Stage 05 · Thrust",
+    kicker: "Chamber V · Rune of the Gale",
     title: "The Exhaust Nozzle — Where Everything Pays Off",
-    text: "Adds no heat and no pressure. It just shapes the exit to turn leftover energy into raw velocity and push the plane forward.",
+    text: "Adds no heat and no pressure. Just shapes the exit to turn leftover energy into raw velocity and hurl the plane forward.",
     href: "#stage-5",
-    linkText: "Jump to Stage 5 ↓"
+    linkText: "Read Chamber V ↓"
   }
 };
 

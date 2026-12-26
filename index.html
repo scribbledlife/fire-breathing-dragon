@@ -4,20 +4,24 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>The Real-Life Fire-Breathing Dragon: A Jet Engine</title>
-  <meta name="description" content="An interactive walkthrough of all five stages inside a jet engine—written and built by Mridul Goel.">
+  <meta name="description" content="An interactive scroll-codex explaining all five stages inside a jet engine—written and built by Mridul Goel.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <!-- Slim top ribbon bar -->
   <header class="site-header">
     <div class="header-inner">
-      <a class="brand" href="#top">Mridul Goel &middot; Notebook #01</a>
-      <nav class="stage-nav" aria-label="Engine stages">
-        <a href="#stage-1">1 Intake</a>
-        <a href="#stage-2">2 Compressor</a>
-        <a href="#stage-3">3 Combustor</a>
-        <a href="#stage-4">4 Turbine</a>
-        <a href="#stage-5">5 Nozzle</a>
-        <a href="#sources">Sources</a>
+      <a class="brand" href="#top">Codex I &middot; Mridul Goel</a>
+      <nav class="stage-nav" aria-label="Scroll chapters">
+        <a href="#stage-1">I Intake</a>
+        <a href="#stage-2">II Compressor</a>
+        <a href="#stage-3">III Combustor</a>
+        <a href="#stage-4">IV Turbine</a>
+        <a href="#stage-5">V Nozzle</a>
+        <a href="#sources">Archive</a>
       </nav>
     </div>
     <div class="read-progress" aria-hidden="true">
@@ -25,180 +29,209 @@
     </div>
   </header>
 
-  <main id="top">
-    <!-- Hero / Intro -->
-    <section class="intro-section">
-      <div class="prose-col">
-        <p class="dateline">Hack Club Explorables &middot; About a 5-minute interactive read</p>
-        <h1>The Real-Life Fire-Breathing Dragon: A Jet Engine</h1>
-        <p class="subtitle">A deep dive into the complex systems of the jet engine and how it truly functions!</p>
+  <div class="scroll-stage">
+    <!-- Top wooden scroll roller -->
+    <div class="scroll-roller scroll-roller-top" aria-hidden="true">
+      <span class="roller-cap roller-cap-left"></span>
+      <span class="roller-shaft"></span>
+      <span class="roller-cap roller-cap-right"></span>
+    </div>
 
-        <p>
-          Who knew? Even humans could create dragons; I mean, that’s essentially what a jet engine is.
-          Sure, it’s not the same… but it’s pretty close, cutting through the stratosphere at immense speeds,
-          breathing fire, and fascinating everyone that sees it. Well, I don’t think everyone, because whenever
-          I board a commercial plane with my family, they are always complaining, “GOSH, this plane is SOO loud,”
-          and I am sure it’s not only my family, but the fact of the matter is, humans don’t tend to appreciate
-          this beast of a human creation.
-        </p>
-        <p>
-          The next time you board a commercial flight, take a glance out the window at that massive engine
-          hanging off the wing. Just try to visualize what goes on inside there, metal blades spinning at speeds
-          of over 4000 RPM, and that too in temperatures hotter than volcanic eruptions! Now, I know that must
-          be hard to just imagine, so that’s why I, Mridul Goel, will walk you through how this hunk of metal
-          large enough to fly over 200 people across the world really works. So, sit back, get your popcorn,
-          because you are about to be on the flight of your lifetime!
-        </p>
-      </div>
+    <main id="top" class="parchment-scroll">
+      <div class="scroll-inner-border">
+        <!-- Hero / Intro -->
+        <section class="intro-section">
+          <div class="prose-col">
+            <div class="wax-seal-row" aria-hidden="true">
+              <span class="seal-line"></span>
+              <svg class="wax-seal" viewBox="0 0 72 72" width="64" height="64">
+                <path d="M36 4 C45 3,52 9,59 13 C64 19,69 27,67 36 C69 44,65 53,58 59 C51 64,45 69,36 67 C27 69,20 64,13 58 C8 52,4 44,5 36 C3 27,9 19,15 13 C22 8,28 3,36 4 Z" fill="#8f2416" stroke="#5b140b" stroke-width="1.5"/>
+                <circle cx="36" cy="36" r="22" fill="none" stroke="#c87a5e" stroke-width="1.2" opacity="0.7"/>
+                <!-- Simple dragon-turbine sigil -->
+                <path d="M36 18 L43 36 L36 54 L29 36 Z" fill="none" stroke="#f0d9b5" stroke-width="1.8" stroke-linejoin="round"/>
+                <path d="M20 36 L36 30 L52 36 L36 42 Z" fill="none" stroke="#f0d9b5" stroke-width="1.5" stroke-linejoin="round"/>
+                <circle cx="36" cy="36" r="3" fill="#f0d9b5"/>
+              </svg>
+              <span class="seal-line"></span>
+            </div>
 
-      <!-- Hand-drawn cross-section map of the whole engine -->
-      <figure class="figure-wide cutaway-figure">
-        <div class="figure-head">
-          <span class="figure-label">Fig. 0 &mdash; Cutaway Map</span>
-          <span class="figure-hint">Click any section to inspect its job &amp; jump down</span>
-        </div>
+            <p class="dateline">Hack Club Explorables &middot; Folio I &middot; About a 5-minute read</p>
+            <h1>The Real-Life Fire-Breathing Dragon: A Jet Engine</h1>
+            <p class="subtitle">A deep dive into the complex systems of the jet engine and how it truly functions!</p>
 
-        <div class="svg-wrap">
-          <svg id="engine-map" viewBox="0 0 900 290" width="900" height="290" role="img" aria-label="Interactive cutaway diagram of a jet engine showing the five stages">
-            <!-- Centerline axis -->
-            <line x1="25" y1="145" x2="875" y2="145" stroke="#a69c8b" stroke-width="1" stroke-dasharray="6 5"/>
-
-            <!-- Airflow arrow hints -->
-            <g class="flow-arrows" fill="none" stroke="#2b5d82" stroke-width="2" stroke-linecap="round">
-              <path d="M 38 110 L 82 110 M 75 104 L 82 110 L 75 116"/>
-              <path d="M 38 145 L 82 145 M 75 139 L 82 145 L 75 151"/>
-              <path d="M 38 180 L 82 180 M 75 174 L 82 180 L 75 186"/>
-            </g>
-
-            <!-- Outer engine casing outline -->
-            <path d="M 105 68
-                     C 94 68, 94 84, 105 84
-                     L 185 84
-                     L 380 96
-                     L 555 82
-                     L 685 102
-                     L 795 116
-                     L 795 174
-                     L 685 188
-                     L 555 208
-                     L 380 194
-                     L 185 206
-                     L 105 206
-                     C 94 206, 94 222, 105 222"
-                  fill="none" stroke="#1f1d1a" stroke-width="2.5" stroke-linejoin="round"/>
-
-            <!-- Stage 1: Intake -->
-            <g class="map-stage" data-stage="1" tabindex="0" role="button" aria-label="Stage 1: The Air Intake">
-              <path class="stage-fill" d="M 105 84 L 185 84 L 185 206 L 105 206 Z" fill="#dbe6ee"/>
-              <path d="M 105 68 C 90 68, 90 92, 112 92 L 185 92 M 105 222 C 90 222, 90 198, 112 198 L 185 198" fill="none" stroke="#2b5d82" stroke-width="2"/>
-              <circle cx="155" cy="145" r="18" fill="#f6f1e7" stroke="#1f1d1a" stroke-width="1.8"/>
-              <path d="M 140 145 Q 155 130 173 145 Q 155 160 140 145 Z" fill="#c9c0b1" stroke="#1f1d1a" stroke-width="1.2"/>
-              <text x="145" y="45" text-anchor="middle" class="map-num">01</text>
-              <text x="145" y="250" text-anchor="middle" class="map-name">Intake</text>
-              <line x1="145" y1="53" x2="145" y2="82" stroke="#1f1d1a" stroke-width="1"/>
-            </g>
-
-            <!-- Stage 2: Compressor -->
-            <g class="map-stage" data-stage="2" tabindex="0" role="button" aria-label="Stage 2: The Compressor">
-              <path class="stage-fill" d="M 185 84 L 380 96 L 380 194 L 185 206 Z" fill="#cfdbe6"/>
-              <!-- Shrinking blade rows -->
-              <g stroke="#1f1d1a" stroke-width="2.5" stroke-linecap="round">
-                <line x1="205" y1="90" x2="205" y2="128"/>
-                <line x1="205" y1="162" x2="205" y2="200"/>
-                <line x1="230" y1="92" x2="230" y2="129"/>
-                <line x1="230" y1="161" x2="230" y2="198"/>
-                <line x1="255" y1="94" x2="255" y2="130"/>
-                <line x1="255" y1="160" x2="255" y2="196"/>
-                <line x1="280" y1="96" x2="280" y2="131"/>
-                <line x1="280" y1="159" x2="280" y2="194"/>
-                <line x1="305" y1="98" x2="305" y2="132"/>
-                <line x1="305" y1="158" x2="305" y2="192"/>
-                <line x1="330" y1="100" x2="330" y2="133"/>
-                <line x1="330" y1="157" x2="330" y2="190"/>
-                <line x1="355" y1="102" x2="355" y2="134"/>
-                <line x1="355" y1="156" x2="355" y2="188"/>
-              </g>
-              <text x="282" y="45" text-anchor="middle" class="map-num">02</text>
-              <text x="282" y="250" text-anchor="middle" class="map-name">Compressor</text>
-              <line x1="282" y1="53" x2="282" y2="90" stroke="#1f1d1a" stroke-width="1"/>
-            </g>
-
-            <!-- Stage 3: Combustion Chamber -->
-            <g class="map-stage" data-stage="3" tabindex="0" role="button" aria-label="Stage 3: The Combustion Chamber">
-              <path class="stage-fill" d="M 380 96 L 555 82 L 555 208 L 380 194 Z" fill="#f3d4c4"/>
-              <!-- Flame tubes (annular) -->
-              <path d="M 398 110 C 425 96, 515 98, 540 112 C 515 124, 425 126, 398 110 Z" fill="#c84b24" fill-opacity="0.85" stroke="#1f1d1a" stroke-width="1.3"/>
-              <path d="M 398 180 C 425 166, 515 164, 540 178 C 515 192, 425 194, 398 180 Z" fill="#c84b24" fill-opacity="0.85" stroke="#1f1d1a" stroke-width="1.3"/>
-              <!-- Inner glow dots -->
-              <circle cx="430" cy="111" r="4" fill="#f6f1e7"/>
-              <circle cx="430" cy="179" r="4" fill="#f6f1e7"/>
-              <text x="467" y="45" text-anchor="middle" class="map-num">03</text>
-              <text x="467" y="250" text-anchor="middle" class="map-name">Combustor</text>
-              <line x1="467" y1="53" x2="467" y2="88" stroke="#1f1d1a" stroke-width="1"/>
-            </g>
-
-            <!-- Stage 4: Turbine -->
-            <g class="map-stage" data-stage="4" tabindex="0" role="button" aria-label="Stage 4: The Turbine">
-              <path class="stage-fill" d="M 555 82 L 685 102 L 685 188 L 555 208 Z" fill="#ebd2bd"/>
-              <!-- Expanding turbine blades -->
-              <g stroke="#1f1d1a" stroke-width="2.5" stroke-linecap="round">
-                <line x1="578" y1="98" x2="578" y2="132"/>
-                <line x1="578" y1="158" x2="578" y2="192"/>
-                <line x1="605" y1="101" x2="605" y2="131"/>
-                <line x1="605" y1="159" x2="605" y2="189"/>
-                <line x1="635" y1="104" x2="635" y2="130"/>
-                <line x1="635" y1="160" x2="635" y2="186"/>
-                <line x1="664" y1="107" x2="664" y2="128"/>
-                <line x1="664" y1="162" x2="664" y2="183"/>
-              </g>
-              <text x="620" y="45" text-anchor="middle" class="map-num">04</text>
-              <text x="620" y="250" text-anchor="middle" class="map-name">Turbine</text>
-              <line x1="620" y1="53" x2="620" y2="92" stroke="#1f1d1a" stroke-width="1"/>
-            </g>
-
-            <!-- Stage 5: Exhaust Nozzle -->
-            <g class="map-stage" data-stage="5" tabindex="0" role="button" aria-label="Stage 5: The Exhaust Nozzle">
-              <path class="stage-fill" d="M 685 102 L 795 116 L 795 174 L 685 188 Z" fill="#e5d7cb"/>
-              <!-- Center exhaust cone -->
-              <path d="M 685 129 L 765 145 L 685 161 Z" fill="#c9c0b1" stroke="#1f1d1a" stroke-width="1.5"/>
-              <!-- Exhaust plume lines -->
-              <g fill="none" stroke="#c84b24" stroke-width="2" stroke-linecap="round">
-                <path d="M 806 128 L 856 122 M 849 117 L 857 122 L 850 128"/>
-                <path d="M 806 145 L 870 145 M 862 139 L 870 145 L 862 151"/>
-                <path d="M 806 162 L 856 168 M 850 162 L 857 168 L 849 173"/>
-              </g>
-              <text x="740" y="45" text-anchor="middle" class="map-num">05</text>
-              <text x="740" y="250" text-anchor="middle" class="map-name">Nozzle</text>
-              <line x1="740" y1="53" x2="740" y2="108" stroke="#1f1d1a" stroke-width="1"/>
-            </g>
-
-            <!-- Central shaft linking compressor and turbine -->
-            <rect x="172" y="136" width="513" height="18" fill="#efe8da" stroke="#1f1d1a" stroke-width="1.8"/>
-            <line x1="172" y1="145" x2="685" y2="145" stroke="#7d7365" stroke-width="1" stroke-dasharray="4 4"/>
-          </svg>
-        </div>
-
-        <div class="map-readout" id="map-readout">
-          <div class="readout-meta">
-            <span class="readout-kicker" id="readout-kicker">Pick a stage above</span>
-            <strong id="readout-title">The 5-Stage Journey of Air</strong>
+            <p class="dropcap">
+              Who knew? Even humans could create dragons; I mean, that’s essentially what a jet engine is.
+              Sure, it’s not the same… but it’s pretty close, cutting through the stratosphere at immense speeds,
+              breathing fire, and fascinating everyone that sees it. Well, I don’t think everyone, because whenever
+              I board a commercial plane with my family, they are always complaining, “GOSH, this plane is SOO loud,”
+              and I am sure it’s not only my family, but the fact of the matter is, humans don’t tend to appreciate
+              this beast of a human creation.
+            </p>
+            <p>
+              The next time you board a commercial flight, take a glance out the window at that massive engine
+              hanging off the wing. Just try to visualize what goes on inside there, metal blades spinning at speeds
+              of over 4000 RPM, and that too in temperatures hotter than volcanic eruptions! Now, I know that must
+              be hard to just imagine, so that’s why I, Mridul Goel, will walk you through how this hunk of metal
+              large enough to fly over 200 people across the world really works. So, sit back, get your popcorn,
+              because you are about to be on the flight of your lifetime!
+            </p>
           </div>
-          <p id="readout-text">
-            Every drop of thrust starts as regular outside air, gets squeezed, set on fire, harvested by spinning blades, and blasted out the back.
-          </p>
-          <a class="readout-link" id="readout-link" href="#stage-1">Start at Stage 1 &darr;</a>
-        </div>
-      </figure>
-    </section>
 
-    <hr class="section-rule">
+          <!-- Ink-and-wash anatomy sketch of the whole engine -->
+          <figure class="figure-wide cutaway-figure">
+            <div class="figure-head">
+              <span class="figure-label">Plate 0 &mdash; Anatomy of the Iron Dragon</span>
+              <span class="figure-hint">Select any chamber rune to read its purpose</span>
+            </div>
+
+            <div class="svg-wrap">
+              <svg id="engine-map" viewBox="0 0 900 290" width="900" height="290" role="img" aria-label="Ink-and-wash cutaway diagram of a jet engine showing the five stages">
+                <!-- Hand-inked axis -->
+                <line x1="25" y1="145" x2="875" y2="145" stroke="#8e7453" stroke-width="1" stroke-dasharray="6 5"/>
+
+                <!-- Incoming breath arrows -->
+                <g class="flow-arrows" fill="none" stroke="#28545f" stroke-width="2" stroke-linecap="round">
+                  <path d="M 34 110 L 82 110 M 75 104 L 82 110 L 75 116"/>
+                  <path d="M 34 145 L 82 145 M 75 139 L 82 145 L 75 151"/>
+                  <path d="M 34 180 L 82 180 M 75 174 L 82 180 L 75 186"/>
+                </g>
+
+                <!-- Outer casing outline -->
+                <path d="M 105 68
+                         C 94 68, 94 84, 105 84
+                         L 185 84
+                         L 380 96
+                         L 555 82
+                         L 685 102
+                         L 795 116
+                         L 795 174
+                         L 685 188
+                         L 555 208
+                         L 380 194
+                         L 185 206
+                         L 105 206
+                         C 94 206, 94 222, 105 222"
+                      fill="none" stroke="#2a1d13" stroke-width="2.6" stroke-linejoin="round"/>
+
+                <!-- Stage 1: Intake -->
+                <g class="map-stage" data-stage="1" tabindex="0" role="button" aria-label="Stage 1: The Air Intake">
+                  <path class="stage-fill" d="M 105 84 L 185 84 L 185 206 L 105 206 Z" fill="#cddad6"/>
+                  <path d="M 105 68 C 90 68, 90 92, 112 92 L 185 92 M 105 222 C 90 222, 90 198, 112 198 L 185 198" fill="none" stroke="#28545f" stroke-width="2.2"/>
+                  <circle cx="155" cy="145" r="18" fill="#efe3c8" stroke="#2a1d13" stroke-width="1.8"/>
+                  <path d="M 140 145 Q 155 130 173 145 Q 155 160 140 145 Z" fill="#b89f79" stroke="#2a1d13" stroke-width="1.2"/>
+                  <text x="145" y="42" text-anchor="middle" class="map-num">I</text>
+                  <text x="145" y="252" text-anchor="middle" class="map-name">Intake</text>
+                  <line x1="145" y1="50" x2="145" y2="82" stroke="#5a4533" stroke-width="1.1"/>
+                </g>
+
+                <!-- Stage 2: Compressor -->
+                <g class="map-stage" data-stage="2" tabindex="0" role="button" aria-label="Stage 2: The Compressor">
+                  <path class="stage-fill" d="M 185 84 L 380 96 L 380 194 L 185 206 Z" fill="#c7d2cf"/>
+                  <g stroke="#2a1d13" stroke-width="2.4" stroke-linecap="round">
+                    <line x1="205" y1="90" x2="205" y2="128"/>
+                    <line x1="205" y1="162" x2="205" y2="200"/>
+                    <line x1="230" y1="92" x2="230" y2="129"/>
+                    <line x1="230" y1="161" x2="230" y2="198"/>
+                    <line x1="255" y1="94" x2="255" y2="130"/>
+                    <line x1="255" y1="160" x2="255" y2="196"/>
+                    <line x1="280" y1="96" x2="280" y2="131"/>
+                    <line x1="280" y1="159" x2="280" y2="194"/>
+                    <line x1="305" y1="98" x2="305" y2="132"/>
+                    <line x1="305" y1="158" x2="305" y2="192"/>
+                    <line x1="330" y1="100" x2="330" y2="133"/>
+                    <line x1="330" y1="157" x2="330" y2="190"/>
+                    <line x1="355" y1="102" x2="355" y2="134"/>
+                    <line x1="355" y1="156" x2="355" y2="188"/>
+                  </g>
+                  <text x="282" y="42" text-anchor="middle" class="map-num">II</text>
+                  <text x="282" y="252" text-anchor="middle" class="map-name">Compressor</text>
+                  <line x1="282" y1="50" x2="282" y2="90" stroke="#5a4533" stroke-width="1.1"/>
+                </g>
+
+                <!-- Stage 3: Combustion Chamber -->
+                <g class="map-stage" data-stage="3" tabindex="0" role="button" aria-label="Stage 3: The Combustion Chamber">
+                  <path class="stage-fill" d="M 380 96 L 555 82 L 555 208 L 380 194 Z" fill="#e8c3ad"/>
+                  <path d="M 398 110 C 425 96, 515 98, 540 112 C 515 124, 425 126, 398 110 Z" fill="#9b2c1a" fill-opacity="0.88" stroke="#2a1d13" stroke-width="1.3"/>
+                  <path d="M 398 180 C 425 166, 515 164, 540 178 C 515 192, 425 194, 398 180 Z" fill="#9b2c1a" fill-opacity="0.88" stroke="#2a1d13" stroke-width="1.3"/>
+                  <circle cx="430" cy="111" r="4" fill="#efe3c8"/>
+                  <circle cx="430" cy="179" r="4" fill="#efe3c8"/>
+                  <text x="467" y="42" text-anchor="middle" class="map-num">III</text>
+                  <text x="467" y="252" text-anchor="middle" class="map-name">Combustor</text>
+                  <line x1="467" y1="50" x2="467" y2="88" stroke="#5a4533" stroke-width="1.1"/>
+                </g>
+
+                <!-- Stage 4: Turbine -->
+                <g class="map-stage" data-stage="4" tabindex="0" role="button" aria-label="Stage 4: The Turbine">
+                  <path class="stage-fill" d="M 555 82 L 685 102 L 685 188 L 555 208 Z" fill="#e0c7a4"/>
+                  <g stroke="#2a1d13" stroke-width="2.4" stroke-linecap="round">
+                    <line x1="578" y1="98" x2="578" y2="132"/>
+                    <line x1="578" y1="158" x2="578" y2="192"/>
+                    <line x1="605" y1="101" x2="605" y2="131"/>
+                    <line x1="605" y1="159" x2="605" y2="189"/>
+                    <line x1="635" y1="104" x2="635" y2="130"/>
+                    <line x1="635" y1="160" x2="635" y2="186"/>
+                    <line x1="664" y1="107" x2="664" y2="128"/>
+                    <line x1="664" y1="162" x2="664" y2="183"/>
+                  </g>
+                  <text x="620" y="42" text-anchor="middle" class="map-num">IV</text>
+                  <text x="620" y="252" text-anchor="middle" class="map-name">Turbine</text>
+                  <line x1="620" y1="50" x2="620" y2="92" stroke="#5a4533" stroke-width="1.1"/>
+                </g>
+
+                <!-- Stage 5: Exhaust Nozzle -->
+                <g class="map-stage" data-stage="5" tabindex="0" role="button" aria-label="Stage 5: The Exhaust Nozzle">
+                  <path class="stage-fill" d="M 685 102 L 795 116 L 795 174 L 685 188 Z" fill="#dcc6b2"/>
+                  <path d="M 685 129 L 765 145 L 685 161 Z" fill="#b89f79" stroke="#2a1d13" stroke-width="1.5"/>
+                  <g fill="none" stroke="#9b2c1a" stroke-width="2" stroke-linecap="round">
+                    <path d="M 806 128 L 856 122 M 849 117 L 857 122 L 850 128"/>
+                    <path d="M 806 145 L 870 145 M 862 139 L 870 145 L 862 151"/>
+                    <path d="M 806 162 L 856 168 M 850 162 L 857 168 L 849 173"/>
+                  </g>
+                  <text x="740" y="42" text-anchor="middle" class="map-num">V</text>
+                  <text x="740" y="252" text-anchor="middle" class="map-name">Nozzle</text>
+                  <line x1="740" y1="50" x2="740" y2="108" stroke="#5a4533" stroke-width="1.1"/>
+                </g>
+
+                <!-- Central bronze shaft -->
+                <rect x="172" y="136" width="513" height="18" fill="#e5d4b1" stroke="#2a1d13" stroke-width="1.8"/>
+                <line x1="172" y1="145" x2="685" y2="145" stroke="#8c6522" stroke-width="1" stroke-dasharray="4 4"/>
+              </svg>
+            </div>
+
+            <div class="map-readout" id="map-readout">
+              <div class="readout-meta">
+                <span class="readout-kicker" id="readout-kicker">Inspect a rune above</span>
+                <strong id="readout-title">The Five-Chamber Journey of Breath</strong>
+              </div>
+              <p id="readout-text">
+                Every ounce of thrust starts as ordinary sky, gets crushed, set ablaze, harvested by spinning single-crystal blades, and loosed out the tail.
+              </p>
+              <a class="readout-link" id="readout-link" href="#stage-1">Begin at Chamber I &darr;</a>
+            </div>
+          </figure>
+        </section>
+
+        <div class="rune-divider" aria-hidden="true">
+          <span></span>
+          <svg viewBox="0 0 28 28" width="20" height="20"><path d="M14 2 L24 14 L14 26 L4 14 Z M14 7 L19 14 L14 21 L9 14 Z" fill="none" stroke="#8c6522" stroke-width="1.5"/></svg>
+          <span></span>
+        </div>
 
     <!-- Stage 1: Exact draft text from pages 19–20 + bullet-point glossary -->
     <section id="stage-1" class="stage-section prose-col">
-      <p class="stage-tag">Phase 1</p>
-      <h2>The Air Intake — The Dragon’s Mouth</h2>
+      <div class="stage-heading-row">
+        <svg class="rune-badge" viewBox="0 0 44 44" width="42" height="42" aria-hidden="true">
+          <rect x="4" y="4" width="36" height="36" transform="rotate(45 22 22)" fill="none" stroke="#8c6522" stroke-width="1.4"/>
+          <path d="M12 22 Q22 12 32 22 Q22 32 12 22 Z" fill="none" stroke="#28545f" stroke-width="2"/>
+          <circle cx="22" cy="22" r="3" fill="#28545f"/>
+        </svg>
+        <div>
+          <p class="stage-tag">Phase I &middot; Rune of Breath</p>
+          <h2>The Air Intake — The Dragon’s Mouth</h2>
+        </div>
+      </div>
 
-      <p>
+      <p class="dropcap">
         Alright, let’s start right at the very front, the mouth of the beast! In fancy engineering terms,
         they call this the air intake, and honestly, it might just look like a massive gaping hole that
         swallows air, but it’s actually deceptively smart. I mean, its main job is to gulp down that oxygen,
@@ -242,7 +275,7 @@
       </p>
 
       <details class="glossary-note">
-        <summary>Quick terms from Phase 1 (Subsonic, Supersonic &amp; Mach)</summary>
+        <summary>Translator’s Margin Notes &mdash; Phase I Terms (Subsonic, Supersonic &amp; Mach)</summary>
         <dl>
           <dt>Subsonic</dt>
           <dd>Relating to or traveling at a speed less than that of sound (Mach &lt; 1).</dd>
@@ -258,14 +291,26 @@
       </div>
     </section>
 
-    <hr class="section-rule">
+        <div class="rune-divider" aria-hidden="true">
+          <span></span>
+          <svg viewBox="0 0 28 28" width="20" height="20"><path d="M14 2 L24 14 L14 26 L4 14 Z M14 7 L19 14 L14 21 L9 14 Z" fill="none" stroke="#8c6522" stroke-width="1.5"/></svg>
+          <span></span>
+        </div>
 
     <!-- Stage 2: Exact draft text from pages 20–21 + bullet-point glossary -->
     <section id="stage-2" class="stage-section prose-col">
-      <p class="stage-tag">Phase 2</p>
-      <h2>The Compressor — Squeezing Air into Something Dangerous</h2>
+      <div class="stage-heading-row">
+        <svg class="rune-badge" viewBox="0 0 44 44" width="42" height="42" aria-hidden="true">
+          <rect x="4" y="4" width="36" height="36" transform="rotate(45 22 22)" fill="none" stroke="#8c6522" stroke-width="1.4"/>
+          <path d="M15 14 L22 22 L15 30 M29 14 L22 22 L29 30" fill="none" stroke="#28545f" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+        <div>
+          <p class="stage-tag">Phase II &middot; Rune of Pressure</p>
+          <h2>The Compressor — Squeezing Air into Something Dangerous</h2>
+        </div>
+      </div>
 
-      <p>
+      <p class="dropcap">
         Alright, so our metal dragon just took a massive gulp of air, and now it is time to squeeze it!
         Welcome to Phase 2, The Compressor, where the only goal is to take that fast-moving air and crush
         it down as hard as physically possible before tossing it into the fire. Why do we need to do this?
@@ -314,7 +359,7 @@
       </p>
 
       <details class="glossary-note">
-        <summary>Quick terms from Phase 2 (Airfoil Cascades, Fluid Density &amp; Axial Velocity)</summary>
+        <summary>Translator’s Margin Notes &mdash; Phase II Terms (Airfoil Cascades, Density &amp; Axial Velocity)</summary>
         <dl>
           <dt>Airfoil cascades</dt>
           <dd>Rows of identical airfoils (blades) arranged at regular intervals to deflect fluid flow inside turbomachinery like compressors and turbines.</dd>
@@ -332,14 +377,27 @@
       </div>
     </section>
 
-    <hr class="section-rule">
+        <div class="rune-divider" aria-hidden="true">
+          <span></span>
+          <svg viewBox="0 0 28 28" width="20" height="20"><path d="M14 2 L24 14 L14 26 L4 14 Z M14 7 L19 14 L14 21 L9 14 Z" fill="none" stroke="#8c6522" stroke-width="1.5"/></svg>
+          <span></span>
+        </div>
 
     <!-- Stage 3: Drafted from Phase 3 bullet points (pages 6–8) in Mridul's voice -->
     <section id="stage-3" class="stage-section prose-col">
-      <p class="stage-tag">Phase 3</p>
-      <h2>The Combustion Chamber — Where Physics Gets Uncomfortable</h2>
+      <div class="stage-heading-row">
+        <svg class="rune-badge" viewBox="0 0 44 44" width="42" height="42" aria-hidden="true">
+          <rect x="4" y="4" width="36" height="36" transform="rotate(45 22 22)" fill="none" stroke="#8c6522" stroke-width="1.4"/>
+          <path d="M22 11 C27 18, 30 22, 27 28 C25 32, 19 32, 17 28 C14 22, 17 18, 22 11 Z" fill="none" stroke="#9b2c1a" stroke-width="2" stroke-linejoin="round"/>
+          <path d="M22 19 C24 23, 24 26, 22 29 C20 26, 20 23, 22 19 Z" fill="#9b2c1a"/>
+        </svg>
+        <div>
+          <p class="stage-tag">Phase III &middot; Rune of Fire</p>
+          <h2>The Combustion Chamber — Where Physics Gets Uncomfortable</h2>
+        </div>
+      </div>
 
-      <p>
+      <p class="dropcap">
         Okay, now that the compressor has crushed our air down to insane pressures, it is finally time
         to light the fire! Welcome to Phase 3, the combustion chamber—basically the dragon’s belly.
         Its job sounds simple on paper: take that squeezed air, spray it with fuel, burn the mixture
@@ -437,7 +495,7 @@
       </p>
 
       <details class="glossary-note">
-        <summary>Quick terms from Phase 3 (Stoichiometric, Annulus &amp; Afterburner)</summary>
+        <summary>Translator’s Margin Notes &mdash; Phase III Terms (Stoichiometric, Annulus &amp; Afterburner)</summary>
         <dl>
           <dt>Stoichiometric ratio</dt>
           <dd>The exact, “perfect recipe” ratio of air and fuel needed for a chemical reaction to complete with no leftovers—about 15:1 here, compared to the engine’s overall ~100:1.</dd>
@@ -453,14 +511,28 @@
       </div>
     </section>
 
-    <hr class="section-rule">
+        <div class="rune-divider" aria-hidden="true">
+          <span></span>
+          <svg viewBox="0 0 28 28" width="20" height="20"><path d="M14 2 L24 14 L14 26 L4 14 Z M14 7 L19 14 L14 21 L9 14 Z" fill="none" stroke="#8c6522" stroke-width="1.5"/></svg>
+          <span></span>
+        </div>
 
     <!-- Stage 4: Drafted from Stage 4 bullet points (pages 9–12) in Mridul's voice -->
     <section id="stage-4" class="stage-section prose-col">
-      <p class="stage-tag">Stage 4</p>
-      <h2>The Turbine — Operating Above Its Own Melting Point</h2>
+      <div class="stage-heading-row">
+        <svg class="rune-badge" viewBox="0 0 44 44" width="42" height="42" aria-hidden="true">
+          <rect x="4" y="4" width="36" height="36" transform="rotate(45 22 22)" fill="none" stroke="#8c6522" stroke-width="1.4"/>
+          <circle cx="22" cy="22" r="9" fill="none" stroke="#8c6522" stroke-width="1.8"/>
+          <path d="M22 10 L22 34 M10 22 L34 22 M13.5 13.5 L30.5 30.5 M30.5 13.5 L13.5 30.5" stroke="#2a1d13" stroke-width="1.5"/>
+          <circle cx="22" cy="22" r="3.2" fill="#9b2c1a"/>
+        </svg>
+        <div>
+          <p class="stage-tag">Stage IV &middot; Rune of the Iron Heart</p>
+          <h2>The Turbine — Operating Above Its Own Melting Point</h2>
+        </div>
+      </div>
 
-      <p>
+      <p class="dropcap">
         Now those insanely hot, high-pressure gases are blasting out of the combustion chamber toward
         the back of the engine—and right in their path sits the <strong>turbine</strong>. Its job is
         to intercept that raging gas and steal as much energy from it as possible. All that stolen
@@ -550,7 +622,7 @@
       </p>
 
       <details class="glossary-note">
-        <summary>Quick terms from Stage 4 (Superalloy, Creep, Polycrystalline, Fatigue &amp; More)</summary>
+        <summary>Translator’s Margin Notes &mdash; Stage IV Terms (Superalloy, Creep, Fatigue &amp; More)</summary>
         <dl>
           <dt>Superalloy</dt>
           <dd>A specially engineered metal (often nickel, cobalt, and chromium) designed to stay strong at temperatures that would destroy ordinary metals.</dd>
@@ -576,14 +648,26 @@
       </div>
     </section>
 
-    <hr class="section-rule">
+        <div class="rune-divider" aria-hidden="true">
+          <span></span>
+          <svg viewBox="0 0 28 28" width="20" height="20"><path d="M14 2 L24 14 L14 26 L4 14 Z M14 7 L19 14 L14 21 L9 14 Z" fill="none" stroke="#8c6522" stroke-width="1.5"/></svg>
+          <span></span>
+        </div>
 
     <!-- Stage 5: Drafted from Stage 5 bullet points (pages 13–15) in Mridul's voice -->
     <section id="stage-5" class="stage-section prose-col">
-      <p class="stage-tag">Stage 5</p>
-      <h2>The Exhaust Nozzle — Where Everything Pays Off</h2>
+      <div class="stage-heading-row">
+        <svg class="rune-badge" viewBox="0 0 44 44" width="42" height="42" aria-hidden="true">
+          <rect x="4" y="4" width="36" height="36" transform="rotate(45 22 22)" fill="none" stroke="#8c6522" stroke-width="1.4"/>
+          <path d="M11 16 L22 20 L33 13 M11 22 L34 22 M11 28 L22 24 L33 31" fill="none" stroke="#9b2c1a" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+        <div>
+          <p class="stage-tag">Stage V &middot; Rune of the Gale</p>
+          <h2>The Exhaust Nozzle — Where Everything Pays Off</h2>
+        </div>
+      </div>
 
-      <p>
+      <p class="dropcap">
         Even after the turbine steals its share of energy to spin the compressor up front, those hot
         exhaust gases still have massive amounts of heat and pressure left inside them. Enter the
         <strong>exhaust nozzle</strong>—the engine’s final sentence. Everything before this was
@@ -659,7 +743,7 @@
       </p>
 
       <details class="glossary-note">
-        <summary>Quick terms from Stage 5 (Newton’s Third Law, Choked Flow, de Laval &amp; More)</summary>
+        <summary>Translator’s Margin Notes &mdash; Stage V Terms (Newton’s Third Law, de Laval &amp; More)</summary>
         <dl>
           <dt>Newton’s Third Law</dt>
           <dd>For every action, there is an equal and opposite reaction. Blasting exhaust backwards pushes the aircraft forward.</dd>
@@ -683,15 +767,19 @@
       </div>
     </section>
 
-    <hr class="section-rule">
+        <div class="rune-divider" aria-hidden="true">
+          <span></span>
+          <svg viewBox="0 0 28 28" width="20" height="20"><path d="M14 2 L24 14 L14 26 L4 14 Z M14 7 L19 14 L14 21 L9 14 Z" fill="none" stroke="#8c6522" stroke-width="1.5"/></svg>
+          <span></span>
+        </div>
 
     <!-- Full bibliography from pages 16–18 (+ inline LibreTexts link from page 6) -->
     <section id="sources" class="stage-section prose-col">
-      <p class="stage-tag">Bibliography</p>
+      <p class="stage-tag">The Archive</p>
       <h2>Sources &amp; Further Reading</h2>
-      <p class="muted">All 37 references collected during research for this explorable.</p>
+      <p class="muted">All 37 chronicles and references collected during research for this scroll.</p>
       <details class="glossary-note sources-drawer">
-        <summary>Show all 37 sources</summary>
+        <summary>Unseal all 37 sources</summary>
         <ol class="sources-list">
           <li>American Scientist. (2018, April 30). <em>Each blade a single crystal.</em> <a href="https://www.americanscientist.org/article/each-blade-a-single-crystal" target="_blank" rel="noopener">americanscientist.org</a></li>
           <li>Arnedo, M. (2024, June 26). <em>Inlet.</em> Engineering LibreTexts. <a href="https://eng.libretexts.org/Bookshelves/Aerospace_Engineering/Fundamentals_of_Aerospace_Engineering_(Arnedo)/06:_Aircraft_propulsion/6.02:_The_jet_engine/6.2.02:_Inlet" target="_blank" rel="noopener">eng.libretexts.org</a></li>
@@ -733,11 +821,20 @@
         </ol>
       </details>
     </section>
-  </main>
+      </div><!-- /.scroll-inner-border -->
+    </main>
+
+    <!-- Bottom wooden scroll roller -->
+    <div class="scroll-roller scroll-roller-bottom" aria-hidden="true">
+      <span class="roller-cap roller-cap-left"></span>
+      <span class="roller-shaft"></span>
+      <span class="roller-cap roller-cap-right"></span>
+    </div>
+  </div><!-- /.scroll-stage -->
 
   <footer class="site-footer">
     <div class="prose-col">
-      <p>Written &amp; built by <strong>Mridul Goel</strong> for Hack Club Explorables. Plain HTML, CSS, and JS—no frameworks.</p>
+      <p>Inscribed &amp; built by <strong>Mridul Goel</strong> for Hack Club Explorables. Plain HTML, CSS, and vanilla JS.</p>
     </div>
   </footer>
 
