@@ -1,0 +1,343 @@
+/* ==========================================================
+   The Real-Life Fire-Breathing Dragon: A Jet Engine
+   Style: Warm drafting paper, charcoal ink, zero AI-slop.
+   ========================================================== */
+
+:root {
+  --paper: #f6f1e7;
+  --paper-deep: #ede6d6;
+  --ink: #1f1d1a;
+  --ink-soft: #575046;
+  --rule: #c9bfae;
+  --air: #2b5d82;       /* cool outside air & intake */
+  --air-wash: #dbe6ee;
+  --fire: #c84b24;      /* combustion, heat & danger */
+  --fire-wash: #f4e1d8;
+
+  --font-serif: "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Georgia, serif;
+  --font-sans: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  --font-mono: ui-monospace, "Cascadia Mono", Consolas, "Courier New", monospace;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background-color: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  font-size: 17px;
+  line-height: 1.72;
+  /* Very subtle drafting-paper grain via tiny hairline dots */
+  background-image: radial-gradient(rgba(31, 29, 26, 0.055) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+/* ---------- Header ---------- */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  background: var(--paper);
+  border-bottom: 1.5px solid var(--ink);
+}
+
+.header-inner {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 10px 20px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 20px;
+}
+
+.brand {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.stage-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 14px;
+}
+
+.stage-nav a {
+  font-family: var(--font-mono);
+  font-size: 12.5px;
+  color: var(--ink-soft);
+  text-decoration: none;
+  padding: 2px 0;
+  border-bottom: 2px solid transparent;
+}
+
+.stage-nav a:hover,
+.stage-nav a:focus-visible {
+  color: var(--ink);
+  border-bottom-color: var(--fire);
+  outline: none;
+}
+
+.read-progress {
+  height: 3px;
+  background: var(--paper-deep);
+}
+
+.read-progress-fill {
+  height: 100%;
+  width: 0%;
+  background: var(--fire);
+  transition: width 80ms linear;
+}
+
+/* ---------- Layout columns ---------- */
+main {
+  padding: 40px 20px 64px;
+}
+
+.prose-col {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.figure-wide {
+  max-width: 920px;
+  margin: 36px auto 0;
+  padding: 0;
+}
+
+.section-rule {
+  max-width: 700px;
+  margin: 56px auto;
+  border: 0;
+  border-top: 1px dashed var(--rule);
+}
+
+/* ---------- Typography ---------- */
+.dateline,
+.stage-tag,
+.figure-label,
+.readout-kicker {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--ink-soft);
+  margin: 0 0 8px;
+}
+
+.stage-tag {
+  color: var(--fire);
+  font-weight: 700;
+}
+
+h1, h2, h3 {
+  font-family: var(--font-serif);
+  font-weight: 700;
+  color: var(--ink);
+  line-height: 1.18;
+}
+
+h1 {
+  font-size: clamp(2rem, 4.4vw, 3.1rem);
+  margin: 0 0 12px;
+  letter-spacing: -0.015em;
+}
+
+h2 {
+  font-size: clamp(1.5rem, 3vw, 2.05rem);
+  margin: 0 0 16px;
+}
+
+.subtitle {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 1.2rem;
+  color: var(--ink-soft);
+  margin: 0 0 28px;
+  padding-bottom: 18px;
+  border-bottom: 1px solid var(--rule);
+}
+
+p {
+  margin: 0 0 18px;
+}
+
+.muted {
+  color: var(--ink-soft);
+}
+
+/* ---------- Cutaway Diagram (Fig. 0) ---------- */
+.cutaway-figure {
+  background: #fbf8f2;
+  border: 1.5px solid var(--ink);
+  padding: 18px 20px 20px;
+}
+
+.figure-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.figure-label {
+  margin: 0;
+  color: var(--ink);
+  font-weight: 700;
+}
+
+.figure-hint {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--ink-soft);
+}
+
+.svg-wrap {
+  width: 100%;
+  overflow-x: auto;
+}
+
+#engine-map {
+  display: block;
+  width: 100%;
+  height: auto;
+  min-width: 620px;
+}
+
+.map-stage {
+  cursor: pointer;
+  outline: none;
+}
+
+.map-stage .stage-fill {
+  transition: opacity 140ms ease, stroke-width 140ms ease;
+  stroke: transparent;
+  stroke-width: 2px;
+}
+
+.map-stage:hover .stage-fill,
+.map-stage:focus-visible .stage-fill,
+.map-stage.is-active .stage-fill {
+  stroke: var(--ink);
+  stroke-width: 2.5px;
+}
+
+.map-num {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 700;
+  fill: var(--ink);
+}
+
+.map-name {
+  font-family: var(--font-sans);
+  font-size: 13px;
+  font-weight: 600;
+  fill: var(--ink);
+}
+
+.map-stage.is-active .map-num,
+.map-stage.is-active .map-name {
+  fill: var(--fire);
+}
+
+.map-readout {
+  margin-top: 14px;
+  padding-top: 14px;
+  border-top: 1px solid var(--rule);
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 6px 20px;
+  align-items: center;
+}
+
+.readout-meta {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 8px 14px;
+}
+
+.readout-kicker {
+  margin: 0;
+  color: var(--air);
+  font-weight: 700;
+}
+
+.map-readout p {
+  margin: 0;
+  font-size: 15.5px;
+  color: var(--ink-soft);
+}
+
+.readout-link {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--ink);
+  text-decoration: none;
+  white-space: nowrap;
+  border: 1.5px solid var(--ink);
+  background: var(--paper);
+  padding: 6px 12px;
+}
+
+.readout-link:hover,
+.readout-link:focus-visible {
+  background: var(--ink);
+  color: var(--paper);
+  outline: none;
+}
+
+/* ---------- WIP Placeholder Notes ---------- */
+.wip-note {
+  background: var(--paper-deep);
+  border: 1px dashed var(--ink-soft);
+  padding: 14px 16px;
+  font-size: 15.5px;
+  color: var(--ink-soft);
+}
+
+/* ---------- Footer ---------- */
+.site-footer {
+  border-top: 1.5px solid var(--ink);
+  background: var(--paper-deep);
+  padding: 24px 20px;
+  font-size: 14.5px;
+  color: var(--ink-soft);
+}
+
+.site-footer p {
+  margin: 0;
+}
+
+/* ---------- Mobile ---------- */
+@media (max-width: 640px) {
+  body {
+    font-size: 16px;
+  }
+
+  .map-readout {
+    grid-template-columns: 1fr;
+  }
+
+  .readout-link {
+    justify-self: start;
+  }
+}
