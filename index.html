@@ -193,22 +193,142 @@
 
     <hr class="section-rule">
 
-    <!-- Stage placeholders (built and committed one stage at a time) -->
+    <!-- Stage 1: Exact draft text from pages 19–20 + bullet-point glossary -->
     <section id="stage-1" class="stage-section prose-col">
       <p class="stage-tag">Phase 1</p>
       <h2>The Air Intake — The Dragon’s Mouth</h2>
+
+      <p>
+        Alright, let’s start right at the very front, the mouth of the beast! In fancy engineering terms,
+        they call this the air intake, and honestly, it might just look like a massive gaping hole that
+        swallows air, but it’s actually deceptively smart. I mean, its main job is to gulp down that oxygen,
+        slow it down, and start squeezing it without wasting even a single drop of the air’s energy. Why?
+        Well, just like a real fire, our metal dragon CANNOT physically breathe fire without a constant,
+        massive supply of outside oxygen! Even the slightest bit of pressure lost at this stage is thrust
+        you will NEVER be able to get back.
+      </p>
+
+      <p>
+        Now, think about sticking your hand out the car window on the highway; you feel that wind smacking
+        against your hand, right? Now imagine doing that while cruising at 900 km/h! At that insane speed,
+        air is essentially being “rammed” into the engine just by the sheer speed of the plane, which
+        engineers actually call the <strong>“Ram Effect.”</strong> It’s basically a FREE power boost before
+        the engine does any real work, meaning the faster you fly, the more of this boost you get!
+      </p>
+
+      <p>
+        But catching this air isn’t as easy as just leaving a window open, because for commercial flights
+        that fly subsonic (slower than sound), the lip of the intake MUST be perfectly rounded so the air
+        scoops cleanly and hugs the surface all the way in. This straightforward “pod” or “pitot” system
+        maximizes the ram effect while minimizing weight and aerodynamic drag. If the wind hits at a weird
+        angle, like during crosswinds or steep takeoffs, and detaches, the airflow becomes a turbulent mess,
+        and the engine basically starts choking on its own air. They call this a compressor surge, and yeah,
+        it’s not something you want happening!
+      </p>
+
+      <p>
+        But what if you are flying a fighter jet faster than sound? Well, at supersonic speeds, the air
+        ahead has NO idea the plane is approaching, creating this near-instant wall of compressed air called
+        a <strong>shock wave</strong>. To deal with this, engineers put angled plates inside to purposely
+        create controlled shock waves that step the air down to subsonic speeds before it hits the engine.
+        Aircraft that travel faster than Mach 2 use variable-geometry intakes so the shape can shift across
+        speeds. Planes like the SR-71 Blackbird, flying at a crazy Mach 3.2, actually had a spike at the
+        front that moved forwards and backwards in flight to position these shock waves perfectly! And if
+        they mess this up? Boom, you get an <strong>“Inlet Unstart.”</strong> If the airflow mismatches, those
+        shock waves can violently blast right out the front of the intake, sending the aircraft into an
+        uncontrolled roll so fast that the pilot’s helmet smashes into the cockpit wall in a fraction of
+        seconds! SR-71 pilots dealt with this regularly, so engineers have truly put in their best effort
+        to keep our dragon from throwing a supersonic tantrum.
+      </p>
+
+      <details class="glossary-note">
+        <summary>Quick terms from Phase 1 (Subsonic, Supersonic &amp; Mach)</summary>
+        <dl>
+          <dt>Subsonic</dt>
+          <dd>Relating to or traveling at a speed less than that of sound (Mach &lt; 1).</dd>
+          <dt>Supersonic</dt>
+          <dd>Relating to or traveling at a speed greater than that of sound (Mach 1–5).</dd>
+          <dt>Mach number</dt>
+          <dd>The ratio of an object’s speed to the local speed of sound: subsonic (Mach &lt; 1), transonic (near Mach 1), supersonic (Mach 1–5), and hypersonic (Mach &gt; 5).</dd>
+        </dl>
+      </details>
+
       <div class="wip-note">
-        <strong>Next commit:</strong> Your exact Phase 1 text + an interactive Mach / shockwave simulator (subsonic rounded lip, Ram Effect, SR-71 movable spike, and Inlet Unstart).
+        <strong>Interactive slot (later):</strong> Draggable Mach slider (subsonic rounded lip &rarr; Ram Effect &rarr; oblique shock waves &rarr; SR-71 spike &rarr; Inlet Unstart trigger).
       </div>
     </section>
 
     <hr class="section-rule">
 
+    <!-- Stage 2: Exact draft text from pages 20–21 + bullet-point glossary -->
     <section id="stage-2" class="stage-section prose-col">
       <p class="stage-tag">Phase 2</p>
       <h2>The Compressor — Squeezing Air into Something Dangerous</h2>
+
+      <p>
+        Alright, so our metal dragon just took a massive gulp of air, and now it is time to squeeze it!
+        Welcome to Phase 2, The Compressor, where the only goal is to take that fast-moving air and crush
+        it down as hard as physically possible before tossing it into the fire. Why do we need to do this?
+        Because the tighter the air is compressed, the more violently and powerfully it will explode when
+        fuel is finally added! Pressure is absolutely the name of the game here.
+        <!-- FACT-CHECK: Standard sea-level pressure is ~14.7 PSI; 17.91 PSI -> 70 PSI is ~4:1 (like the J85), while modern 40:1 engines reach ~500–600 PSI. Check with Mridul before final polish. -->
+        Air enters the front of the engine at around 17.91 PSI at sea level, but thanks to modern aerospace
+        engineering, the air leaving the compressor can be squeezed 40 times tighter than when it entered!
+      </p>
+
+      <p>
+        Now, you might be thinking we just use one giant fan to do all this squeezing, but it is actually
+        a delicate team effort of alternating blades working together—rows of <em>airfoil cascades</em>.
+        These blades are called <strong>rotors</strong> and <strong>stators</strong>. The rotors are attached
+        to the central shaft and spin at mind-boggling speeds to grab the air and violently accelerate it,
+        ramming it full of kinetic energy. Right behind them are the stators, which are blades that do NOT
+        move at all. Their job is to purposely slow that fast air down, forcing all that kinetic energy to
+        convert directly into pressure. The cycle is incredibly rhythmic: spin it up, slow it down, pressure
+        rises, spin it up again, slow it down again, and pressure rises again.
+      </p>
+
+      <p>
+        Since a single stage of these blades only increases pressure by about 20 percent (a ratio of roughly
+        1.2:1), why not just build one massive blade to do it all at once? Well, rising pressure actually
+        fights back. If you push the air too hard in one go, the pressure fights the airflow, and the air
+        literally loses its grip on the blades just like a car sliding on a wet road. So engineers spread
+        the work across several gentle steps to keep the air flowing smoothly—a J85 engine, for example,
+        uses 8 stages at 1.2 each to reach an overall pressure ratio of about 4.3:1, while modern turbofans
+        climb past 30:1! As the air moves through these steps, it becomes denser and takes up way less space,
+        which is exactly why the compressor blades get noticeably smaller toward the back of the engine. This
+        shrinking design lets the engine maintain a constant forward speed as the air gets heavier.
+      </p>
+
+      <p>
+        But when things go wrong here, they go DRAMATICALLY wrong! If the airflow suddenly changes because
+        the plane pitches up too fast, the pilot slams the throttle, or a bird gets sucked in, the compressor
+        can stall near the front. The blades lose their grip, the energy needed to run the compressor drops,
+        the hot air at the rear makes the turbine accelerate violently, and the whole engine backfires. They
+        call this a <strong>compressor surge</strong>, and it results in a massive loud bang, a literal
+        burst of flame shooting right out the FRONT of the engine, and potentially blade damage. Modern
+        engines use electronics to control pressure, and most modern commercial turbofans also use a
+        <strong>two-spool system</strong> (or “split spool compressor”). Instead of one big compressor trying
+        to handle everything, they split it into two independent sections spinning on different shafts at
+        their own perfect speeds—a low-pressure front section and a high-pressure rear section—making it a
+        fundamentally smarter and much safer design.
+      </p>
+
+      <details class="glossary-note">
+        <summary>Quick terms from Phase 2 (Airfoil Cascades, Fluid Density &amp; Axial Velocity)</summary>
+        <dl>
+          <dt>Airfoil cascades</dt>
+          <dd>Rows of identical airfoils (blades) arranged at regular intervals to deflect fluid flow inside turbomachinery like compressors and turbines.</dd>
+          <dt>Fluid density</dt>
+          <dd>The amount of mass in a given volume of a fluid—basically how heavy or light the air is for its size.</dd>
+          <dt>Axial velocity</dt>
+          <dd>The speed at which the air moves straight forward along the central axis of the engine duct.</dd>
+          <dt>Inlet</dt>
+          <dd>The front opening of a jet engine where air enters.</dd>
+        </dl>
+      </details>
+
       <div class="wip-note">
-        <strong>Coming in Commit 3:</strong> Your Phase 2 text (finished in your voice) + rotor/stator stage builder, shrinking blades visualizer, and Compressor Surge trigger.
+        <strong>Interactive slot (later):</strong> Rotor/stator stage builder showing shrinking blades and climbing pressure (1.2× per stage), plus a Compressor Surge trigger.
       </div>
     </section>
 
